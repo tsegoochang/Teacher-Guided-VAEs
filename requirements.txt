@@ -1,0 +1,12 @@
+# Core non-PyTorch dependencies for the TCSC reproducibility package.
+# PyTorch/torchvision are checked by install_requirements.sh but are not
+# installed by default, because Colab/AutoDL/GPU servers often already provide
+# a CUDA-matched torch stack.
+numpy
+scipy
+scikit-learn
+pandas
+matplotlib
+tqdm
+pillow
+requests

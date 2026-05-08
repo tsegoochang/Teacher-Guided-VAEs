@@ -1,0 +1,202 @@
+[
+  {
+    "path": "MANIFEST.json",
+    "bytes": 3605
+  },
+  {
+    "path": "README.md",
+    "bytes": 2184
+  },
+  {
+    "path": "docs/CIFAR100_REPRODUCTION.md",
+    "bytes": 4968
+  },
+  {
+    "path": "docs/CIFAR10_STATUS.md",
+    "bytes": 121
+  },
+  {
+    "path": "docs/CLAIMS_AND_LIMITATIONS.md",
+    "bytes": 189
+  },
+  {
+    "path": "docs/TROUBLESHOOTING.md",
+    "bytes": 161
+  },
+  {
+    "path": "environment.yml",
+    "bytes": 213
+  },
+  {
+    "path": "paper/figures/architecture_detail.pdf",
+    "bytes": 96128
+  },
+  {
+    "path": "paper/figures/architecture_detail.tex",
+    "bytes": 5377
+  },
+  {
+    "path": "paper/figures/architecture_overview.pdf",
+    "bytes": 79820
+  },
+  {
+    "path": "paper/figures/architecture_overview.tex",
+    "bytes": 3356
+  },
+  {
+    "path": "paper/main.pdf",
+    "bytes": 454419
+  },
+  {
+    "path": "paper/main.tex",
+    "bytes": 78486
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 123
+  },
+  {
+    "path": "results_reference/cifar100/cifar100_baselines_table.tex",
+    "bytes": 962
+  },
+  {
+    "path": "results_reference/cifar100/cifar100_baselines_with_vq_rows.json",
+    "bytes": 1264
+  },
+  {
+    "path": "results_reference/cifar100/cifar100_fixed_teacher_seed_sweep_rows.json",
+    "bytes": 1801
+  },
+  {
+    "path": "results_reference/cifar100/cifar100_fixed_teacher_seed_sweep_table.tex",
+    "bytes": 1074
+  },
+  {
+    "path": "results_reference/cifar100/cifar100_main_prevention_collapse_rescue_rows.json",
+    "bytes": 667
+  },
+  {
+    "path": "results_reference/cifar100/cifar100_main_prevention_collapse_rescue_table.tex",
+    "bytes": 615
+  },
+  {
+    "path": "results_reference/tinyimagenet200_fixedT0_3seed/fixedT0_3seed_all_rows.json",
+    "bytes": 2832
+  },
+  {
+    "path": "results_reference/tinyimagenet200_fixedT0_3seed/fixedT0_3seed_table.tex",
+    "bytes": 634
+  },
+  {
+    "path": "scripts/cifar100/collect_cifar100_baseline_table.py",
+    "bytes": 3201
+  },
+  {
+    "path": "scripts/cifar100/collect_cifar100_results.py",
+    "bytes": 4367
+  },
+  {
+    "path": "scripts/cifar100/make_cifar100_baseline_table.py",
+    "bytes": 139
+  },
+  {
+    "path": "scripts/cifar100/run_cifar100_3gpu_parallel_resume_pipeline.sh",
+    "bytes": 5625
+  },
+  {
+    "path": "scripts/cifar100/run_cifar100_all_fixed_teacher_w8.sh",
+    "bytes": 1161
+  },
+  {
+    "path": "scripts/cifar100/run_cifar100_all_fixed_teacher_w8_stable.sh",
+    "bytes": 2011
+  },
+  {
+    "path": "scripts/cifar100/run_cifar100_baselines_oneclick.sh",
+    "bytes": 2789
+  },
+  {
+    "path": "scripts/cifar100/run_cifar100_baselines_with_vq.sh",
+    "bytes": 933
+  },
+  {
+    "path": "scripts/cifar100/run_cifar100_multiseed_B.sh",
+    "bytes": 8798
+  },
+  {
+    "path": "scripts/cifar100/run_cifar100_teacher_freeze_pipeline.sh",
+    "bytes": 446
+  },
+  {
+    "path": "scripts/paper/compile_paper_unix.sh",
+    "bytes": 329
+  },
+  {
+    "path": "scripts/paper/compile_paper_windows.ps1",
+    "bytes": 264
+  },
+  {
+    "path": "scripts/tinyimagenet200/cache_fixed_T0_labels.py",
+    "bytes": 2984
+  },
+  {
+    "path": "scripts/tinyimagenet200/collect_fixedT0_3seed_table.py",
+    "bytes": 951
+  },
+  {
+    "path": "scripts/tinyimagenet200/run_tiny_fixedT0_3seed_noanchor.sh",
+    "bytes": 4150
+  },
+  {
+    "path": "scripts/tinyimagenet200/run_tinyimagenet200_oneclick_dynamic_teacher.sh",
+    "bytes": 3776
+  },
+  {
+    "path": "scripts/tinyimagenet200/summarize_fixedT0_seed.py",
+    "bytes": 1138
+  },
+  {
+    "path": "src/cifar100/cifar100_3gpu_parallel_resume_pipeline.py",
+    "bytes": 34518
+  },
+  {
+    "path": "src/cifar100/cifar100_baseline_compare.py",
+    "bytes": 26225
+  },
+  {
+    "path": "src/cifar100/cifar100_teacher_freeze_pipeline.py",
+    "bytes": 31586
+  },
+  {
+    "path": "src/cifar100/train_tc_sc_main_v7_sharedsafe_v2_cifar100_feasible.py",
+    "bytes": 31390
+  },
+  {
+    "path": "src/cifar100/train_tc_sc_main_v7_sharedsafe_v2_cifar100_resume_teacher.py",
+    "bytes": 32120
+  },
+  {
+    "path": "src/cifar100/train_tc_sc_main_v7_sharedsafe_v2_cifar100_resume_teacher_stable.py",
+    "bytes": 32410
+  },
+  {
+    "path": "src/legacy_cifar10_and_safeorbit/paper_update.zip",
+    "bytes": 265936
+  },
+  {
+    "path": "src/legacy_cifar10_and_safeorbit/tc_sc_paper_package_v7_sharedsafe_v2.zip",
+    "bytes": 17348
+  },
+  {
+    "path": "src/legacy_cifar10_and_safeorbit/tcsc_safeorbit_release.zip",
+    "bytes": 167121
+  },
+  {
+    "path": "src/tinyimagenet200/tinyimagenet200_fixedT0_pipeline.py",
+    "bytes": 40089
+  },
+  {
+    "path": "src/tinyimagenet200/tinyimagenet200_resume_pipeline.py",
+    "bytes": 38611
+  }
+]

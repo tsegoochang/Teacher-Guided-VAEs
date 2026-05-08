@@ -1,0 +1,8 @@
+# Full paper run
+TINY_ROOT=./data/tiny-imagenet-200 SEEDS="0 1 2" ./run_tiny_fixedT0_3seed_noanchor.sh
+
+# 2-epoch smoke test
+TINY_ROOT=./data/tiny-imagenet-200 ./run_tiny_smoke_2epochs.sh
+
+# Generate figures after run, from project root
+python tools/plot_tcsc_results.py --roots code/tinyimage200/results --outdir figures/tinyimage200

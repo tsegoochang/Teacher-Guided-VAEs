@@ -1,0 +1,8 @@
+# Full/noalign/rescue sanity run
+DATA_ROOT=./data SEED=0 ./run_cifar10_full_noalign_rescue.sh
+
+# 2-epoch smoke test
+DATA_ROOT=./data ./run_cifar10_smoke_2epochs.sh
+
+# Generate figures after run, from project root
+python tools/plot_tcsc_results.py --roots code/cifar10/results --outdir figures/cifar10

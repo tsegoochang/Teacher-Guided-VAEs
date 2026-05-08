@@ -1,0 +1,16 @@
+name: tcsc-repro
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - tqdm
+  - pillow
+  - pandas
+  - pip
+  - pip:
+      - torch
+      - torchvision

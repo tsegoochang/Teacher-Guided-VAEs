@@ -1,0 +1,37 @@
+CUDA_VISIBLE_DEVICES=0 PYTHONUNBUFFERED=1 \
+python -u /root/cifar100-search/cifar100_3gpu_parallel_resume_pipeline.py \
+  --phase run_variant \
+  --assets-dir /root/cifar100-search/results/cifar100_3gpu_parallel_resume/rescue_from_noalign_assets \
+  --variant full \
+  --outdir /root/cifar100-search/results/cifar100_3gpu_parallel_resume/rescue_full_from_noalign_run \
+  --data-root ./data \
+  --warmup-epochs 0 \
+  --train-epochs 50 \
+  --batch-size 128 \
+  --num-workers 0
+
+
+
+CUDA_VISIBLE_DEVICES=0 PYTHONUNBUFFERED=1 \
+python -u /root/cifar100-search/cifar100_3gpu_parallel_resume_pipeline.py \
+  --phase run_variant \
+  --assets-dir /root/cifar100-search/results/cifar100_3gpu_parallel_resume \
+  --variant noalign \
+  --outdir /root/cifar100-search/results/cifar100_3gpu_parallel_resume/noalign_run_15 \
+  --data-root ./data \
+  --warmup-epochs 0 \
+  --train-epochs 15 \
+  --batch-size 128 \
+  --num-workers 0
+
+
+python -u /root/cifar100-search/cifar100_3gpu_parallel_resume_pipeline.py \
+  --phase run_variant \
+  --assets-dir /root/cifar100-search/results/cifar100_3gpu_parallel_resume/rescue_from_noalign_assets_15 \
+  --variant full \
+  --outdir /root/cifar100-search/results/cifar100_3gpu_parallel_resume/rescue_full_from_noalign_run_15 \
+  --data-root ./data \
+  --warmup-epochs 0 \
+  --train-epochs 50 \
+  --batch-size 128 \
+  --num-workers 0
